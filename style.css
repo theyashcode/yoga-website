@@ -1,13 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
   *{ margin: 0; padding: 0; box-sizing: border-box;}
-
   ul{ list-style: none; padding: 0;}
   button{ cursor: pointer;}
   label{ display: inline-block;}
   img{ vertical-align: bottom;}
   a{ text-decoration: none; display: inline-block;}
-
+  
   html{ font-size: 16px; --ff:"inter", system-ui, sans-serif; }
   body{ font-family: "inter", system-ui, sans-serif; } 
 
@@ -50,8 +49,7 @@
   .heading h2{ font: 900 52px var(--ff); color:#343A40; margin-top: 96px;}
   .heading p{ font: 400 16px/28px var(--ff); color: #000;}
 
-
- /* .wrap-2{ border: 2px solid;} */
+  
   .boxcontainer{  margin-top: 45px; margin-bottom: 186px;}
 
 
