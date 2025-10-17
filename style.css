@@ -104,3 +104,171 @@
 .footer{ margin: 25px 0 20px 0;}
 
 .sam{ padding: 16px 24px; font: 600 16px/18px var(--ff); background-color: #5F6F52; border-radius: 5px; color: #fff;}
+
+/* responsive */
+
+
+@media screen and (max-width: 992px) {
+    .container {
+        padding: 0 1.5rem; 
+    }
+
+    .col-6, .col-5, .col-7 {
+        grid-column: span 12; 
+    }
+    
+    .col-3, .col-4 {
+        grid-column: span 6; 
+    }
+    
+    header .row {
+        gap: 1rem;
+    }
+
+    header nav {
+        text-align: left;
+    }
+    header nav ul.flex {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+    header nav li a {
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+
+    .banner {
+        margin-top: 50px;
+    }
+    .banner h2 {
+        font-size: 50px;
+        line-height: 1.2;
+    }
+    .banner p {
+        margin: 30px 0;
+    }
+    .banner a {
+        margin-bottom: 50px;
+    }
+
+    .wrap-3 .row {
+        gap: 2rem;
+    }
+    .wrap-3 .col-6 {
+        grid-column: span 12; 
+    }
+    
+    .wrap-4 .col-4 {
+        grid-column: span 6; 
+    }
+
+    .banner-2 .col-6 {
+        grid-column: span 12;
+    }
+    .membership-box {
+        margin: 30px 0; 
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .row > div[class^="col-"] {
+        grid-column: span 12;
+    }
+    .row {
+        gap: 1.5rem;
+    }
+    
+    .heading h2 {
+        font-size: 36px;
+        margin-top: 50px;
+    }
+    .banner h2 {
+        font-size: 40px;
+    }
+
+    header .row {
+        grid-template-columns: 1fr; 
+    }
+    header nav ul.flex {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    header nav li a {
+        margin: 5px 0;
+        display: block;
+    }
+    .banner {
+        text-align: center;
+    }
+    .banner a {
+        display: block;
+        width: 80%;
+        margin: 10px auto 30px auto;
+    }
+    
+    .boxcontainer .row {
+        gap: 1.5rem;
+    }
+    .detail {
+        padding: 40px 15px;
+    }
+    .detail2 {
+        margin-top: 0;
+    }
+
+    .nav2 ul.flex {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav2 ul li a {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .wrap-3 .counting {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .wrap-3 .counting .circle {
+        margin: 0 auto;
+    }
+    
+  
+    .wrap-4 .row {
+        grid-template-columns: 1fr; 
+    }
+    .team-card img {
+        width: 100%;
+        height: auto;
+    }
+    .pg4-p {
+        margin: 20px 0;
+    }
+
+   
+    .last-nav .row, .footer .row {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .last-nav img {
+        margin-bottom: 15px;
+    }
+    .last-nav ul.flex {
+        justify-content: center;
+    }
+    .social-media {
+        text-align: center;
+    }
+    .footer .align-right {
+        text-align: center;
+        margin-top: 15px;
+    }
+}
+
+
+.img-resp {
+    max-width: 100%;
+    height: auto; 
+    display: block;
+}
