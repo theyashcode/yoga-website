@@ -88,7 +88,7 @@
 .wrap-4 a{ font:600 16px/18px var(--ff); padding: 16px 24px 16px 24px; color: #5b6d4f; border: 2px solid #5b6d4f; background-color: inherit; margin: 64px 0 112px 0; border-radius: 5px;}
 
 
-.banner-2{ background: url(image/banner-2.svg) no-repeat  top/cover;}
+.banner-2{ background: url(image/banner-2.webp) no-repeat  top/cover;}
 .membership-box{ background-color: #fff;  border-radius: 5px; padding: 48px; margin: 96px 25px 96px 0;} 
 .membership-box h4{ font: 700 30px var(--ff);}
 .membership-box p{ font: 400 11px/18px var(--ff); margin-top: 25px; margin-bottom: 35px;}
